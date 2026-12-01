@@ -207,7 +207,7 @@ export default function ChangeReport() {
 
             {/* any role can export. Button hides when perms are missing. */}
             {can("EXPORT") && (
-                <p><button type="button" onClick={onExport} disabled={exporting}>Export this scan</button></p>
+                <p><button type="button" className="button-primary" onClick={onExport} disabled={exporting}>Export this scan</button></p>
             )}
 
             {loading && <p>Loading...</p>}

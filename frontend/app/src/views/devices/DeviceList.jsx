@@ -441,7 +441,7 @@ export default function DeviceList() {
 
           {can("EXPORT") && (
 
-            <p><button type="button" onClick={onExport} disabled={exporting}>Export JSON</button></p>
+            <p><button type="button" className="button-primary" onClick={onExport} disabled={exporting}>Export JSON</button></p>
 
           )}
           

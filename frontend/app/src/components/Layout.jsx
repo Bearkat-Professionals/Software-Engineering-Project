@@ -22,11 +22,11 @@ export default function Layout() {
 
         <>
 
-          <header>
+          <header className="app-header">
 
-            <strong>Network Device Scanner</strong>
+            <strong className="brand">Network Device Scanner</strong>
 
-            <nav>
+            <nav className="app-nav">
 
               <NavLink to="/scans">Scan</NavLink>
               <NavLink to="/devices">Devices</NavLink>
