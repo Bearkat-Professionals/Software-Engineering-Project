@@ -225,7 +225,7 @@ export default function BackupScreen() {
           <h1>Backups</h1>
 
           <p>
-            <button type="button" onClick={onBackup} disabled={busy}>
+            <button type="button" className="button-primary" onClick={onBackup} disabled={busy}>
               {busy ? "Working..." : "Back up now"}
             </button>
           </p>

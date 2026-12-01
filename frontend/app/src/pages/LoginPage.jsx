@@ -61,11 +61,13 @@ export default function LoginPage() {
 
     return (
 
-        <main>
+        <main className="login-page">
 
-            <h1>Sign in</h1>
+            <h1 className="brand-title">Network Device Scanner</h1>
 
-            <form onSubmit={onSubmit} autoComplete="off">
+            <p className="login-lead">Sign in</p>
+
+            <form className="login-form" onSubmit={onSubmit} autoComplete="off">
 
                 <label>
 
